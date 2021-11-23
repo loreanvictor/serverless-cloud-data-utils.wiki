@@ -2,7 +2,7 @@
 <img src="https://raw.githubusercontent.com/loreanvictor/serverless-cloud-data-utils/main/serverless-data.svg" width="128px"/>
 </div>
 
-# `serverless-cloud-data-utils`
+# Serverless Cloud Data Utils
 
 ### [Home](./home)
 ### [How to Install](./how-to-install)
