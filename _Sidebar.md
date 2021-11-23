@@ -3,7 +3,6 @@
 # Serverless Cloud Data Utils
 
 ### [Home](./home)
-### [How to Install](./how-to-install)
 ### [Indexes](./indexes)
 ### [Queries](./queries)
 ### [Models](./models)
