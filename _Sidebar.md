@@ -1,7 +1,3 @@
-<div align="center">
-<img src="https://raw.githubusercontent.com/loreanvictor/serverless-cloud-data-utils/main/serverless-data.svg" width="128px"/>
-</div>
-
 # Serverless Cloud Data Utils
 
 ### [Home](./home)
@@ -12,3 +8,6 @@
 
 <br><br>
 
+<div align="center">
+<img src="https://raw.githubusercontent.com/loreanvictor/serverless-cloud-data-utils/main/serverless-data.svg" width="128px"/>
+</div>
