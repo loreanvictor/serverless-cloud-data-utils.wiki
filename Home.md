@@ -35,3 +35,13 @@ Serverless data APIs work by default with key expressions and query strings. Thi
  
   await thing.save()
   ```
+  Queries can use models to hydrate their results:
+  ```ts
+  const result = generalQuery.get(MyModel)
+  ```
+
+<br><br>
+
+👉 Check out the [README](https://github.com/loreanvictor/serverless-cloud-data-utils#how-to-use) for simple usage examples.
+
+<br><br>
