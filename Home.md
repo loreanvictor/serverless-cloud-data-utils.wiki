@@ -5,7 +5,7 @@ Serverless data APIs work by default with key expressions and query strings. Thi
 
 <br>
 
-- **Indexes** \
+- [**Indexes**](./indexes) \
   Indexes describe access paths to objects (of potentially different types). They are identified by their namespace, but they can optionally have a label too, which would make them a secondary index. An index basically encapsulates the way an access path of a specific object should be created.
   ```ts
   const primary = buildIndex({ namespace: 'orders' })
@@ -14,7 +14,7 @@ Serverless data APIs work by default with key expressions and query strings. Thi
 
 <br>
 
-- **Queries** \
+- [**Queries**](./queries) \
   Queries can be built from indexes and can be either exact (pinpointing to one specific item) or describing potentially multiple objects.
   A query basically encapsulates the way a key expression (query string) and its corresponding options should be created.
   ```ts
@@ -24,7 +24,7 @@ Serverless data APIs work by default with key expressions and query strings. Thi
 
 <br>
 
-- **Models** \
+- [**Models**](./models) \
   Models allow hydration of raw database objects into usable and convenient instances.
   ```ts
   class MyModel extends Model<MyModel> { ... }
