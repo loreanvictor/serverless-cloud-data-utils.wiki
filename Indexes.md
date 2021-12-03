@@ -66,3 +66,35 @@ const JoinedAt = buildIndex({ namespace: 'users', label: 'label3', converter: ti
 
 > 💡 The `converter` option used for `JoinedAt` index because not all strings are valid for index values, so illegal values
 > must be converted to some legal value instead. For example, `timekey` utility converts standard date strings into a legal format.
+
+<br>
+
+With these indexes, you can now create [queries](./queries) to access records:
+
+```ts
+import { indexBy } from 'serverless-cloud-data-utils'
+
+const john =
+  await indexBy(Id)
+  .exact('some-hash')
+  .resolve()
+
+const allJohns =
+  await indexBy(Name)
+  .startsWith('john')
+  .resolve()
+
+const devGuys =
+  await indexBy(Department)
+  .exact('dev')
+  .resolve()
+
+const newerGuys =
+  await indexBy(JoinedAt)
+  .after(john.joinedAt)
+  .reverse()
+  .resolve()
+```
+> 💡 In this example we used `.resolve()` method, which returns [raw responses](https://www.serverless.com/cloud/docs/apps/data#response-formats) from serverless data API. It is highly recommended to use a [Model](./models) for hydration instead.
+
+<br><br>
