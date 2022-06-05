@@ -11,6 +11,7 @@
 ## [Indexes](./indexes)
 ## [Queries](./queries)
 ## [Models](./models)
+## [Shadow Keys](./shadow-keys)
 
 <br/>
 
